@@ -15,8 +15,10 @@ allure-report/
 # Compiled class file
 *.class
 
-# Log file
+# Ignore log files except the logs folder
 *.log
+!logs/
+!logs/*.log
 
 # BlueJ files
 *.ctxt
