@@ -1,3 +1,17 @@
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Maven
+target/
+
+# TestNG
+test-output/
+
+# Allure
+allure-results/
+allure-report/
 # Compiled class file
 *.class
 
